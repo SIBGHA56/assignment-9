@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FoodLearn — Learn About Food</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="brand">FoodLearn</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Open menu">☰</button>
+      </nav>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1>Discover, Taste, and Learn</h1>
+          <p>Short lessons on culinary basics, food science, and recipe techniques — perfect for beginners.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#learn">Start Learning</a>
+            <a class="btn" href="#reviews">Read Reviews</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="Delicious food on a table"/>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="learn" class="features">
+        <h2>What you'll learn</h2>
+        <div class="feature-grid">
+          <article>
+            <h3>Food Basics</h3>
+            <p>Ingredients, measurements, and essential techniques every cook should know.</p>
+          </article>
+          <article>
+            <h3>Food Science</h3>
+            <p>Why food behaves the way it does — useful for troubleshooting recipes.</p>
+          </article>
+          <article>
+            <h3>Recipes</h3>
+            <p>Step-by-step beginner-friendly recipes to practice your skills.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="reviews" class="reviews">
+        <h2>Student Reviews</h2>
+        <div class="review-grid">
+          <blockquote class="review">
+            <p>"Clear, fun lessons — I can finally make a perfect omelette!"</p>
+            <cite>— Maya</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Loved the food science explanations. Food makes sense now."</p>
+            <cite>— Daniel</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Great for beginners. The step-by-step recipes are simple and tasty."</p>
+            <cite>— Priya</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Have questions or want to contribute content? Send us a message.</p>
+        <form class="contact-form" action="#" method="post">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send</button>
+            <button class="btn" type="reset">Reset</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="brand">FoodLearn</div>
+        <p>Learn about food, one simple lesson at a time.</p>
+        <small>© 2026 FoodLearn</small>
+      </div>
+    </footer>
+
+    <script>
+      // Small script to toggle nav on narrow screens
+      const toggle = document.querySelector('.nav-toggle');
+      const links = document.querySelector('.nav-links');
+      toggle && toggle.addEventListener('click', () => links.classList.toggle('open'));
+    </script>
+  </body>
+</html>
